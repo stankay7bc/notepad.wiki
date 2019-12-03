@@ -1,0 +1,14 @@
+SYNCING NOTES
+
+From local collection of notes form
+new collection with new and updated 
+notes. 
+
+A note is new if it is not present in 
+cloud collection. A note is updated if
+updated property of an existing local note is
+bigger than the corresponding property 
+in of the note in cloud collection.
+
+Push the new collection to the cloud.
+Write the response to local storage.  
